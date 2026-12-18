@@ -588,6 +588,7 @@ bethom-contracting-llc.mintlify.site
 *takeda-compliance.com
 *gilead-okta.com
 *chewy-okta.com
+*okta-session-support.com
 http://144.208.127.163:58129/40/sspicli.dll
 http://144.208.127.163:58129/90/sspicli.dll
 http://45.86.68.64/1.ps1
